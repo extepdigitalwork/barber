@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Fryzur Słowianka | Halyna Parypa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark-blue: #0a1428;
+            --gold: #c5a059;
+            --light-gold: #e2c286;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark-blue);
+            color: #f0f0f0;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+        .font-cinzel { font-family: 'Cinzel', serif; }
+        .gold-gradient {
+            background: linear-gradient(45deg, #8a6e2f 0%, #c5a059 50%, #8a6e2f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Логотип у колі */
+        .logo-wrapper {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            margin: 0 auto 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.02);
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(197, 160, 89, 0.2);
+        }
+        .logo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Картки послуг */
+        .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            transition: all 0.4s ease;
+        }
+        .service-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+        .service-image {
+            height: 300px;
+            overflow: hidden;
+        }
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .service-card:hover .service-image img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-[#0a1428]/95 p-6 flex justify-between items-center border-b border-gold/10 backdrop-blur-sm">
+        <div class="text-2xl font-cinzel tracking-widest gold-gradient">SŁOWIANKA</div>
+        <div class="hidden md:flex space-x-8 text-[10px] uppercase tracking-[0.2em]">
+            <a href="#home" class="hover:text-gold transition">Start</a>
+            <a href="#uslugi" class="hover:text-gold transition">Usługi</a>
+            <a href="#voucher" class="hover:text-gold transition">Voucher</a>
+            <a href="#kontakt" class="hover:text-gold transition">Kontakt</a>
+        </div>
+        <button class="border border-gold px-6 py-2 text-[10px] uppercase tracking-widest hover:bg-gold hover:text-blue-950 transition">Rezerwacja</button>
+    </nav>
+
+    <header id="home" class="min-h-screen flex items-center justify-center text-center pt-20">
+        <div class="px-4">
+            <div class="logo-wrapper">
+                <img src="1000059642.png" alt="Słowianka Logo">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-cinzel mb-4 tracking-wider uppercase">Studio Fryzur</h1>
+            <h2 class="gold-gradient text-3xl md:text-5xl font-cinzel mb-8 uppercase tracking-widest">Słowianka</h2>
+            <div class="h-px w-32 bg-gold/50 mx-auto mb-8"></div>
+            <p class="text-lg font-light tracking-[0.4em] italic text-gray-400 mb-2">Piękno з tradycji</p>
+            <p class="text-xs uppercase tracking-[0.6em] text-gold font-bold">Halyna Parypa</p>
+        </div>
+    </header>
+
+    <section id="uslugi" class="py-24 bg-black/10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-cinzel text-center gold-gradient mb-16 uppercase">Nasze Usługi</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="service-card overflow-hidden">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=800" alt="Fryzura damska">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-cinzel text-gold text-lg mb-2">Fryzura Damska</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Styl i elegancja</p>
+                    </div>
+                </div>
+
+                <div class="service-card overflow-hidden">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1503910368127-b4420c7ee229?q=80&w=800" alt="Strzyżenie męskie">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-cinzel text-gold text-lg mb-2">Strzyżenie Męskie</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Klasyka i precyzja</p>
+                    </div>
+                </div>
+
+                <div class="service-card overflow-hidden">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1519340333755-50721343aa52?q=80&w=800" alt="Fryzura dziecięca">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-cinzel text-gold text-lg mb-2">Fryzura Dziecięca</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Uśmiech i styl</p>
+                    </div>
+                </div>
+
+                <div class="service-card overflow-hidden">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800" alt="Koloryzacja">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-cinzel text-gold text-lg mb-2">Koloryzacja</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Głębia koloru</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="voucher" class="py-24 border-y border-gold/10">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2">
+                <h2 class="text-4xl font-cinzel mb-6 gold-gradient">Certyfikat Podarunkowy</h2>
+                <p class="text-gray-400 mb-8 leading-relaxed italic">
+                    Podaruj bliskim chwilę relaksu i profesjonalną metamorfozę. Idealny prezent na każdą okazję, dostępny w naszym studio.
+                </p>
+                <button class="bg-gold text-blue-950 px-10 py-4 font-bold uppercase text-[10px] tracking-widest hover:bg-light-gold transition">Kup teraz</button>
+            </div>
+            <div class="lg:w-1/2">
+                <div class="p-2 border border-gold/30 shadow-2xl">
+                    <img src="1000059641.png" alt="Voucher Słowianka" class="w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="py-16 text-center bg-black/20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12 mb-12 text-sm text-gray-400 tracking-widest">
+                <div>
+                    <h4 class="text-gold font-cinzel mb-4">Adres</h4>
+                    <p>ul. Słowiańska 10<br>Twoje Miasto</p>
+                </div>
+                <div>
+                    <h4 class="text-gold font-cinzel mb-4">Kontakt</h4>
+                    <p>+48 123 456 789<br>studio@slowianka.pl</p>
+                </div>
+                <div>
+                    <h4 class="text-gold font-cinzel mb-4">Social Media</h4>
+                    <p>Instagram: @studio_slowianka</p>
+                </div>
+            </div>
+            <div class="h-px w-20 bg-gold/20 mx-auto mb-8"></div>
+            <p class="text-[9px] uppercase tracking-[0.5em] text-gray-600">&copy; 2024 Słowianka | Halyna Parypa</p>
+        </div>
+    </footer>
+
+</body>
+</html>
